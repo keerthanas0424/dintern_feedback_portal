@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Feedback Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Student Feedback Portal</h1>
+        <p>Share your feedback with us!</p>
+
+        <form id="feedbackForm">
+            <input type="text" id="studentName"
+                placeholder="Enter Student Name" required>
+
+            <input type="text" id="subject"
+                placeholder="Enter Subject" required>
+
+            <label for="rating">Select Rating:</label>
+            <select id="rating" required>
+                <option value="">Choose Rating</option>
+                <option value="5">5 - Excellent</option>
+                <option value="4">4 - Very Good</option>
+                <option value="3">3 - Good</option>
+                <option value="2">2 - Average</option>
+                <option value="1">1 - Poor</option>
+            </select>
+
+            <textarea id="comments"
+                placeholder="Write your comments"
+                required></textarea>
+
+            <button type="submit">Submit Feedback</button>
+        </form>
+
+        <h2>Submitted Feedback</h2>
+        <input type="test"id="subjectFilter"
+        placeholder="Filter by subject">
+        <p id="averageRating">Average Rating: 0</p>
+        <div id="feedbackList"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
